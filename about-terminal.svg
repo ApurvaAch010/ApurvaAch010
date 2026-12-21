@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="455" viewBox="0 0 1000 455" role="img" aria-labelledby="title desc">
+  <title id="title">About Me terminal</title>
+  <desc id="desc">A slate-blue dark terminal showing Apurva's introduction, interests, and mindset.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2634"/>
+      <stop offset="1" stop-color="#111923"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="453" rx="14" fill="url(#panel)" stroke="#303d4d" stroke-width="2"/>
+  <path d="M1 52H999" stroke="#303d4d" stroke-width="1.5"/>
+  <circle cx="27" cy="27" r="8" fill="#ff5f57"/>
+  <circle cx="55" cy="27" r="8" fill="#febc2e"/>
+  <circle cx="83" cy="27" r="8" fill="#28c840"/>
+  <g font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="19">
+    <text x="28" y="91" fill="#4ade80" font-weight="bold">apurva@meekey:~$</text><text x="246" y="91" fill="#dce6f1">whoami</text>
+    <text x="28" y="124" fill="#dce6f1">Apurva Acharya</text>
+    <text x="28" y="174" fill="#4ade80" font-weight="bold">apurva@meekey:~$</text><text x="246" y="174" fill="#dce6f1">cat about.txt</text>
+    <text x="28" y="207" fill="#dce6f1">Currently working on myself, building projects</text>
+    <text x="28" y="236" fill="#dce6f1">and exploring new technologies.</text>
+    <text x="28" y="286" fill="#4ade80" font-weight="bold">apurva@meekey:~$</text><text x="246" y="286" fill="#dce6f1">ls interests/</text>
+    <text x="28" y="319" fill="#dce6f1">backend/   databases/   system-design/   open-source/</text>
+    <text x="28" y="354" fill="#4ade80" font-weight="bold">apurva@meekey:~$</text><text x="246" y="354" fill="#79c0ff">echo "Build. Break. Learn. Repeat."</text>
+    <text x="28" y="387" fill="#dce6f1">Build. Break. Learn. Repeat.</text>
+    <text x="28" y="429" fill="#4ade80" font-weight="bold">apurva@meekey:~$</text><text x="246" y="429" fill="#dce6f1">_</text>
+  </g>
+</svg>
