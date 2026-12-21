@@ -1,17 +1,23 @@
-Apurva Acharya
+
+
+# Apurva Acharya
 
 <div align="center">
 
+```text
  █████╗ ██████╗ ██╗   ██╗
 ██╔══██╗██╔══██╗██║   ██║
 ███████║██████╔╝██║   ██║
 ██╔══██║██╔═══╝ ██║   ██║
 ██║  ██║██║     ╚██████╔╝
 ╚═╝  ╚═╝╚═╝      ╚═════╝
+```
 
-Developer • Builder • Explorer
+**Developer • Builder • Explorer**
 
 </div>
+
+---
 
 ## About Me
 
