@@ -4,7 +4,7 @@
 
 <div align="center">
 
-**Developer • Builder • Explorer**
+**Developer • Builder • System Design **
 
 </div>
 
